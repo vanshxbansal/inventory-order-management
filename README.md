@@ -8,12 +8,11 @@ Built for the **Ethara Software Engineer Technical Assessment**.
 
 | Service | URL |
 |---------|-----|
-| Frontend | _Set after Vercel deploy_ |
-| Backend API | _Set after Render deploy_ |
-| API Docs | `{BACKEND_URL}/docs` |
-| Docker Hub | `https://hub.docker.com/r/{DOCKERHUB_USERNAME}/inventory-backend` |
-
-> Update this table after deployment with your actual URLs.
+| Frontend | https://inventory-order-management-rust.vercel.app |
+| Backend API | https://inventory-backend-bmll.onrender.com |
+| API Docs | https://inventory-backend-bmll.onrender.com/docs |
+| GitHub | https://github.com/vanshxbansal/inventory-order-management |
+| Docker Hub | https://hub.docker.com/r/vanshxbansal/inventory-backend |
 
 ## Tech Stack
 
