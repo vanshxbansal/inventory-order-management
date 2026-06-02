@@ -12,7 +12,7 @@ Built for the **Ethara Software Engineer Technical Assessment**.
 | Backend API | https://inventory-backend-bmll.onrender.com |
 | API Docs | https://inventory-backend-bmll.onrender.com/docs |
 | GitHub | https://github.com/vanshxbansal/inventory-order-management |
-| Docker Hub | https://hub.docker.com/r/vanshxbansal/inventory-backend |
+| Docker Hub | https://hub.docker.com/r/vanshxbansal1/inventory-backend |
 
 ## Tech Stack
 
