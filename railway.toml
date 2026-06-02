@@ -1,0 +1,15 @@
+# Railway — deploy at https://railway.app
+# 1. New Project → Deploy from GitHub repo
+# 2. Add PostgreSQL plugin → copy DATABASE_URL into backend service variables
+# 3. Backend service: set root directory / Dockerfile path to backend/
+# 4. Set CORS_ORIGINS to your frontend URL
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "backend/Dockerfile"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 300
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3

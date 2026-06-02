@@ -1,0 +1,13 @@
+# Netlify — deploy at https://netlify.com
+# Connect GitHub repo; Netlify reads this file from repo root.
+# Set VITE_API_URL in Site settings → Environment variables.
+
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "frontend/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
